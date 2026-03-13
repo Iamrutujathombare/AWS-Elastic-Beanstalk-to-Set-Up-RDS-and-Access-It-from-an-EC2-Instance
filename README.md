@@ -47,7 +47,7 @@ User → Elastic Beanstalk Application → EC2 Instance → Amazon RDS Database
 
 ### 📸 Screenshot
 
-![5](Img/beanstalk_archi.jpeg)
+![5](Img/beanstalk_archi.png)
 
 ---
 
